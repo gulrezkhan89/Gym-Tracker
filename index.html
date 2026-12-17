@@ -190,8 +190,7 @@ push:{name:'Push',dow:5,c:'var(--push)',on:'#fff',focus:'Chest, shoulders and tr
 {id:'dips',n:'Dips',sets:3,rng:'8-12',rest:120,bw:1,alts:['Assisted dips','Bench dips']},
 {id:'lat',n:'Lateral raises',sets:3,rng:'12-15',rest:75,alts:['Cable lateral raises','Machine lateral raises']},
 {id:'tri',n:'Triceps pushdown',sets:3,rng:'10-12',rest:75,alts:['Rope pushdown','Overhead cable extension']},
-{id:'crunch',n:'Cable crunch',sets:3,rng:'12-15',rest:60,alts:['Machine crunch','Decline sit-ups']},
-{id:'plank',n:'Plank',sets:3,rng:'45',rest:60,bw:1,unit:'s',alts:['Side plank (each side)']}]},
+{id:'plank',n:'Plank',sets:3,rng:'20-30',rest:60,bw:1,unit:'s',alts:['Incline plank (hands on bench)','Side plank (each side)']}]},
 pull:{name:'Pull',dow:0,c:'var(--pull)',on:'#fff',focus:'Back, rear shoulders and biceps',ex:[
 {id:'dl',n:'Trap-bar deadlift',sets:3,rng:'5',rest:180,w1:{n:'Dumbbell RDL',rng:'8'},alts:['Conventional deadlift']},
 {id:'row',n:'Barbell row',sets:3,rng:'8-10',rest:120,w1:{n:'Chest-supported row'},alts:['Chest-supported machine row','T-bar row']},
@@ -199,16 +198,14 @@ pull:{name:'Pull',dow:0,c:'var(--pull)',on:'#fff',focus:'Back, rear shoulders an
 {id:'rear',n:'Reverse pec deck',sets:3,rng:'12-15',rest:60,alts:['Rear delt dumbbell fly','Cable rear delt fly']},
 {id:'curl',n:'Barbell curl',sets:3,rng:'8-12',rest:75,alts:['EZ-bar curl','Dumbbell curl']},
 {id:'hammer',n:'Hammer curl',sets:3,rng:'10-12',rest:60,alts:['Rope hammer curl']},
-{id:'hlr',n:'Hanging leg raises',sets:3,rng:'10-15',rest:60,bw:1,alts:["Captain's chair leg raises",'Lying leg raises']},
-{id:'twist',n:'Russian twists',sets:3,rng:'20',rest:45,alts:['Cable woodchops']}]},
+{id:'plank',n:'Plank',sets:3,rng:'20-30',rest:60,bw:1,unit:'s',alts:['Incline plank (hands on bench)','Side plank (each side)']}]},
 legs:{name:'Legs',dow:2,c:'var(--legs)',on:'#1b1500',focus:'Quads, hamstrings and calves',ex:[
 {id:'squat',n:'Barbell back squat',sets:4,rng:'6-8',rest:180,w1:{n:'Goblet squat',sets:3,rng:'10'},alts:['Hack squat','Smith machine squat']},
 {id:'lp',n:'Leg press',sets:3,rng:'10-12',rest:120,alts:['Hack squat']},
 {id:'lcurl',n:'Lying leg curl',sets:3,rng:'10-12',rest:75,alts:['Seated leg curl']},
 {id:'lext',n:'Leg extension',sets:3,rng:'10-12',rest:75,alts:[]},
 {id:'calf',n:'Calf raises',sets:4,rng:'12-15',rest:60,alts:['Seated calf raises','Leg press calf raises']},
-{id:'wheel',n:'Ab wheel rollouts',sets:3,rng:'8-12',rest:60,bw:1,alts:['Kneeling ab wheel rollouts']},
-{id:'deadbug',n:'Dead bugs (each side)',sets:3,rng:'12',rest:45,bw:1,alts:[]}]}
+{id:'plank',n:'Plank',sets:3,rng:'20-30',rest:60,bw:1,unit:'s',alts:['Incline plank (hands on bench)','Side plank (each side)']}]}
 };
 const DAYS=['push','pull','legs'];
 const DEFDOW={push:5,pull:0,legs:2};
@@ -229,7 +226,9 @@ const CUES={
 'Goblet squat':['Hold one dumbbell upright against your chest.','Feet shoulder-width, toes slightly out.','Sit down between your hips, elbows inside your knees, chest tall.','Stand by pushing through your whole foot.'],
 'Dips':['Lean slightly forward for more chest, stay upright for more triceps.','Lower until your upper arms are about parallel to the floor.','Press to straight arms without swinging.'],
 'Lat pulldown':['Grip just wider than your shoulders, thighs locked under the pad.','Lean back slightly and pull the bar to your upper chest.','Let it rise slowly to a full stretch.'],
-'Leg press':['Feet shoulder-width in the middle of the platform.','Lower until your knees are around 90°, without your lower back lifting.','Push through your whole foot and do not slam your knees straight.']
+'Leg press':['Feet shoulder-width in the middle of the platform.','Lower until your knees are around 90°, without your lower back lifting.','Push through your whole foot and do not slam your knees straight.'],
+'Plank':['Forearms on the floor, elbows directly under your shoulders.','Squeeze your glutes and brace your stomach as if about to take a light punch.','Keep a straight line from head to heels — do not let your hips sag or pike up.','Stop the set early if your lower back arches or you feel any sharp strain in your abs.'],
+'Incline plank (hands on bench)':['Place your hands or forearms on a sturdy bench so your body is at an easier angle.','Squeeze your glutes and brace your stomach, keeping a straight line from head to heels.','A gentler option while building up core strength or recovering from ab strain.']
 };
 
 const LS='gym-tracker-v1';
